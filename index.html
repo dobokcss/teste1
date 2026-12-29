@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DobokCSS v2.0.0 - Blog 1</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dobokcss/core@2.3.0/dist/tokens.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dobokcss/core@2.3.0/dist/reset.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dobokcss/core@2.3.0/dist/style.min.css" type="text/css" media="all" />
+</head>
+<body class="bg_lgt">
+
+    <!-- MENU HORIZONTAL -->
+    <div class="w_100 bg_prm">
+        <div class="container">
+            <input type="checkbox" id="mn_h_bt" />
+            <label for="mn_h_bt" class="tx_lgt">&#9776;</label>
+            <nav class="mn_h mn_prm">
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="#">Artigos</a>
+                        <ul>
+                            <li><a href="#">Desenvolvimento</a></li>
+                            <li><a href="#">Arquitetura CSS</a></li>
+                            <li><a href="#">Boas Práticas</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="fold">
+        <div class="container">
+            
+            <!-- CABEÇALHO DO BLOG -->
+            <div class="mb_3">
+                <h1 class="tx_xl tx_prm tx_b mb_1">O Nosso Blog Técnico</h1>
+                <p class="tagline">Explorando o desenvolvimento frontend, design systems e arquiteturas CSS modernas.</p>
+            </div>
+
+            <!-- GRELHA PRINCIPAL: CONTEÚDO + BARRA LATERAL -->
+            <div class="row">
+                
+                <!-- LISTA DE ARTIGOS (COLUNA ESQUERDA) -->
+                <div class="gr gr_md_8">
+                    
+                    <!-- ARTIGO EM DESTAQUE -->
+                    <div class="fold">
+                        <span class="tx_sm tx_prm tx_b ds_block mb_1">Arquitetura CSS &bull; 15 Outubro 2026</span>
+                        <h2 class="tx_lg mb_3"><a href="#" class="tx_prm">Construindo Design Systems Escaláveis com DobokCSS</a></h2>
+                        <p class="mb_3">Descubra como estruturar componentes utilitários e variáveis baseadas em tokens para acelerar drasticamente o fluxo de desenvolvimento web sem sacrificar a flexibilidade.</p>
+                        <a href="#" class="bt bt_prm">Ler Artigo Completo</a>
+                    </div>
+
+                    <!-- ARTIGO SECUNDÁRIO -->
+                    <div class="fold">
+                        <span class="tx_sm tx_prm tx_b ds_block mb_1">Desempenho &bull; 10 Outubro 2026</span>
+                        <h2 class="tx_md mb_3"><a href="#" class="tx_prm">Mobile-First Sem Complicação: Estratégias Práticas</a></h2>
+                        <p class="mb_3">Uma análise profunda sobre como desenhar interfaces limpas e totalmente responsivas utilizando seletores nativos e layouts fluidos.</p>
+                        <a href="#" class="bt bt_ntl">Ler Artigo Completo</a>
+                    </div>
+
+                    <!-- ARTIGO TERCIÁRIO -->
+                    <div class="fold">
+                        <span class="tx_sm tx_prm tx_b ds_block mb_1">Produtividade &bull; 02 Outubro 2026</span>
+                        <h2 class="tx_md mb_3"><a href="#" class="tx_prm">O Poder dos Componentes Modulares na Versão 2.0.0</a></h2>
+                        <p class="mb_3">Como organizar a estrutura de pastas e otimizar os pontos de entrada para compilar apenas o CSS estritamente necessário no projeto.</p>
+                        <a href="#" class="bt bt_ntl">Ler Artigo Completo</a>
+                    </div>
+
+                    <!-- PAGINAÇÃO -->
+                    <ul class="pa pa_ac_prm mt_4">
+                        <li><a href="#" class="disabled">&laquo; Anterior</a></li>
+                        <li><a href="#" class="active">1</a></li>
+                        <li><a href="#">2</a></li>
+                        <li><a href="#">3</a></li>
+                        <li><a href="#">Seguinte &raquo;</a></li>
+                    </ul>
+
+                </div>
+
+                <!-- BARRA LATERAL (COLUNA DIREITA) -->
+                <div class="gr gr_md_4">
+                    
+                    <!-- WIDGET DE PESQUISA -->
+                    <div class="bd bd_rounded p_3 bg_wht mb_3 shadow_sm">
+                        <h3 class="tx_md tx_b mb_3">Pesquisar</h3>
+                        <div class="row_flex">
+                            <input type="text" class="w_100 mb_3" placeholder="Procurar artigos...">
+                            <button class="bt bt_prm w_100">Pesquisar</button>
+                        </div>
+                    </div>
+
+                    <!-- WIDGET DE CATEGORIAS -->
+                    <div class="bd bd_rounded p_3 bg_wht mb_3 shadow_sm">
+                        <h3 class="tx_md tx_b mb_3">Categorias</h3>
+                        <ul class="mn_v mn_ntl">
+                            <li><a href="#">Desenvolvimento Frontend (12)</a></li>
+                            <li><a href="#">Arquitetura CSS (8)</a></li>
+                            <li><a href="#">Performance Web (5)</a></li>
+                            <li><a href="#">Boas Práticas (9)</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- WIDGET DE NEWSLETTER -->
+                    <div class="bd bd_rounded p_3 bg_prm tx_wht mb_3 shadow_sm">
+                        <h3 class="tx_md tx_b mb_3">Subscreva a Newsletter</h3>
+                        <p class="tx_sm mb_3">Receba as novidades diretamente no seu correio eletrónico todas as semanas.</p>
+                        <input type="email" class="w_100 mb_3" placeholder="O seu email...">
+                        <button class="bt bt_lgt w_100">Submeter</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
